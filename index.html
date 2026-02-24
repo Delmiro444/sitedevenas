@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechTroca</title>
+
+  <!-- Google AdSense - Substitua pelo seu ID -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+     crossorigin="anonymous"></script>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #0d0d0d;
+      color: #fefefe;
+    }
+    header {
+      background-color: #111;
+      padding: 20px 0;
+      border-bottom: 2px solid #FFD700;
+    }
+    header ul {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+    header a {
+      color: #FFD700;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+    header a:hover { color: white; }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+      color: #FFD700;
+    }
+    h2 {
+      font-size: 24px;
+      margin-top: 30px;
+      margin-bottom: 10px;
+    }
+
+    .banners-destaque {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin: 40px 0;
+    }
+
+    .banner-box {
+      width: 300px;
+      background: #111;
+      border: 1px solid #FFD700;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(255, 215, 0, 0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .banner-box:hover {
+      transform: scale(1.02);
+    }
+
+    .banner-box img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .texto-banner {
+      padding: 15px;
+      text-align: center;
+    }
+
+    .texto-banner h3 {
+      color: #FFD700;
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+
+    .texto-banner p {
+      font-size: 14px;
+      color: #ccc;
+    }
+
+    .banner {
+      background: #1a1a1a;
+      padding: 25px;
+      margin: 30px 0;
+      border-left: 6px solid #FFD700;
+      border-radius: 10px;
+    }
+
+    .produtos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: #111;
+      padding: 15px;
+      border-radius: 10px;
+      border: 1px solid #333;
+      box-shadow: 0 0 10px rgba(255, 215, 0, 0.1);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 6px;
+    }
+
+    .card h3 {
+      margin: 10px 0 5px;
+      color: #FFD700;
+    }
+
+    .botao {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #FFD700;
+      color: #000;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .botao:hover {
+      background: #e6c200;
+    }
+
+    footer {
+      background-color: #111;
+      color: #ccc;
+      text-align: center;
+      padding: 40px 20px;
+      margin-top: 60px;
+      border-top: 2px solid #FFD700;
+    }
+
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #FFD700;
+    }
+
+    footer small {
+      display: block;
+      margin-top: 10px;
+      color: #666;
+    }
+
+    @media (max-width: 600px) {
+      header ul {
+        flex-direction: column;
+        gap: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <ul>
+      <li><a href="contato.html">Contato</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="privacidade.html">Política de Privacidade</a></li>
+      <li><a href="termos.html">Termos de Uso</a></li>
+    </ul>
+  </header>
+
+  <div class="container">
+    <h1>Faça a sua venda ou troca de equipamentos eletrônicos</h1>
+    <p><i>Fácil, rápido e seguro</i></p>
+
+    <main>
+
+      <!-- MINI BANNERS -->
+      <section class="banners-destaque">
+        <div class="banner-box">
+          
+          <div class="texto-banner">
+            <h3>Venda Rápida</h3>
+            <p>Transforme seus eletrônicos em dinheiro!</p>
+            <p>Faça mesmo isso aquele teu telefone antigo, transforme ele em dinheiro</p>
+          </div>
+        </div>
+        <div class="banner-box">
+          
+          <div class="texto-banner">
+            <h3>Troca Inteligente</h3>
+            <p>Negocie com segurança e praticidade.</p>
+            <p>Não saíras a perder, faz as compras/trocas sem pressão</p>
+          </div>
+        </div>
+        <div class="banner-box">
+          
+          <div class="texto-banner">
+            <h3>Ofertas do Dia</h3>
+            <p>Descontos e promoções imperdíveis.</p>
+            <p>Corre já bons decontos boa negociação</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ANÚNCIO AD SENSE ACIMA DOS CARDS -->
+      <div style="margin: 30px 0;">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+             data-ad-slot="XXXXXXXXXX"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+      <h2>Compre e venda seus artigos tecnológicos!</h2>
+      <p>Telefones, computadores, fones, acessórios e muito mais.</p>
+      <p>Tudo que voce precisar fazer é mostrar o que tens a oferecer isso mesmo</p>
+      <p>Aquele smartphone antigo ou partido, computador visor ou outros acessórios traga aqui</p>
+      <p>Nem sempre comprarás com dinheiro e sim com a tua propria troca</p>
+
+      <section class="banner">
+        <p>Aproveite as promoções em jogos de computador e PlayStation.</p>
+        <p>Negócios com segurança, garantia e devolução garantida.</p>
+        <p>Todo tipo de jogos novos e semi novos em discos ou digitais</p>
+        <p>Jogos digitais no valor de 5.000.00 kwanzas</p>
+        <h3>Todo tipo de jogos</h3>
+        <p>PlayStation 3 & 4, 5</p>
+        <p>Computadores</p>
+      </section>
+
+      <section class="produtos">
+        <div class="card">
+          <img src="img.jpg" alt="comandos">
+          <h3>Memorias RAM</h3>
+          <p>Troco por qualquer coisa de valore os preços começam apartir de 10.000.00 Kz</p>
+          <p>Aberto para qualquer tipo de negociação, fique avonte para fazer a sua oferta</p>
+          <a href="https://wa.me/+244932381213" class="botao">Negociar</a>
+        </div>
+        <div class="card">
+          <img src="img1.jpg" alt="comandos">
+          <h3>Comandos seminovos</h3>
+          <p>Em bom estado. Aceito propostas de troca.</p>
+          <a href="https://wa.me/+244932381213" class="botao">Negociar</a>
+        </div>
+        <div class="card">
+          <img src="img5.jpg" alt="fones">
+          <h3>Processadores e placas graficas</h3>
+          <p>Novos, e semi novo tudo a funcionar com garantias</p>
+          <p>Mostra o que tens a dar para receber</p>
+          <a href="https://wa.me/+244932381213" class="botao">Negociar</a>
+        </div>
+      </section>
+
+      <h2>Faça a sua troca</h2>
+      <section class="produtos">
+        <div class="card">
+          <img src="img.jpg" alt="comandos">
+          <h3>Outros acessórios</h3>
+          <p>Troco por qualquer coisa de valore os preços começam apartir de 10.000.00 Kz</p>
+          <p>Aberto para qualquer tipo de negociação, fique avonte para fazer a sua oferta</p>
+          <a href="https://wa.me/+244932381213" class="botao">Fazer troca</a>
+        </div>
+        <div class="card">
+          <img src="img1.jpg" alt="comandos">
+          <h3>Comandos seminovos</h3>
+          <p>Em bom estado. Aceito propostas de troca.</p>
+          <a href="https://wa.me/+244932381213" class="botao">Fazer troca</a>
+        </div>
+        <div class="card">
+          <img src="img5.jpg" alt="fones">
+          <h3>Varios acessorio informaticos</h3>
+          <p>Novos, ainda na caixa e semi novo</p>
+          <a href="https://wa.me/+244932381213" class="botao">Fazer troca</a>
+        </div>
+      </section>
+
+      <!-- ANÚNCIO NO RODAPÉ -->
+      <div style="margin: 50px 0;">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+             data-ad-slot="XXXXXXXXXX"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+
+    </main>
+  </div>
+
+  <footer>
+    <p>📩 Email: delmirobartolomeu444@gmail.com</p>
+    <p>📱 WhatsApp: +244 932 38 12 13</p>
+    <p>⚡ As melhores vendas e trocas rápidas e práticas</p>
+    <p>
+      <a href="privacidade.html">Política de Privacidade</a> |
+      <a href="termos.html">Termos de Uso</a> |
+      <a href="sobre.html">Sobre Nós</a> |
+      <a href="contato.html">Contato</a>
+    </p>
+    <small>© 2025 <strong>TechTroca</strong> | Desenvolvido por <em>Real_delmiro444</em></small>
+  </footer>
+</body>
+</html>
